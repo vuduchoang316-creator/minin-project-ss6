@@ -1,0 +1,74 @@
+.header{
+    background-color: #CCFBF1;
+    color: #0F766E;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+}
+.menu{
+    background-color: #E0F2FE;
+    text-align: center;
+}
+.menu span>a{
+    display:inline;
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+    color:#076696;
+    font-weight: bold;
+}
+span>a:hover{
+    background-color: #1677a8;
+    color:white;
+}
+.footer{
+    background-color: #0F766E ;
+    color:white;
+    text-align: center;
+    font-size: 18px;
+}
+.form{
+    text-align: center;
+    background-color: #F8FAFC;
+}
+.form label{
+    display: block;
+    font-weight: bolder;
+    font-size: 18px;
+    color:#134E4A;
+}
+.form input{
+
+    font-size: 18px;
+}
+.form select{
+    font-size: 18px;
+}
+.submit{
+    background-color: #14a397;
+    color:white;
+    font-weight: bold;
+}
+input[value="Gửi đăng ký"]{
+    font-size: 20px;
+}
+.submit:hover{
+    background-color: #027e75;
+}
+input:focus{
+    background-color: #ECFEFF;
+}
+select:focus{
+    background-color: #ECFEFF;
+}
+textarea:focus{
+     background-color: #ECFEFF;
+}
+textarea{
+    width: 220px;
+    height: 45px;
+    font-size: 18px;
+}
+body{
+    background-color:#F0F9FF;
+}
